@@ -1,0 +1,46 @@
+.page-header {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    color: var(--color-white);
+    margin: 0;
+}
+
+.about-text p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.img-placeholder {
+    background-color: #ddd;
+    height: 300px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-weight: bold;
+}
+
+.bg-blue {
+    background-color: var(--color-blue);
+    color: var(--color-white);
+}
+
+.mission-box h3 {
+    color: var(--color-yellow);
+    margin-bottom: 1rem;
+}
+
+.mission-box p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.text-white {
+    color: white;
+}

@@ -1,0 +1,55 @@
+.branch-card {
+    background: var(--color-white);
+    border: none;
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-md);
+    transition: transform 0.3s ease;
+}
+
+.branch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.branch-city {
+    color: var(--color-blue);
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    display: block;
+    border: none;
+    padding: 0;
+}
+
+.branch-city::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--gradient-accent);
+    margin-top: 0.5rem;
+    border-radius: 2px;
+}
+
+.branch-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    color: var(--color-text-light);
+    font-weight: 500;
+}
+
+.info-icon {
+    color: var(--color-green);
+    background: rgba(0, 168, 89, 0.1);
+    padding: 8px;
+    border-radius: 8px;
+    box-sizing: content-box;
+}

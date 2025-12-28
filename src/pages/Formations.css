@@ -1,0 +1,9 @@
+.header-subtitle {
+    color: var(--color-yellow);
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.cta-section {
+    background-color: var(--color-gray-soft);
+}
