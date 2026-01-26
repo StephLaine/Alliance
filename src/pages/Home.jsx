@@ -58,10 +58,10 @@ const Home = () => {
                         <div className="feature-text">
                             <h2>Pourquoi choisir Alliance Informatique ?</h2>
                             <ul className="feature-list">
-                                <li>✅ <strong>Expertise Reconnue</strong> : Plus de 10 ans d'expérience dans la formation.</li>
-                                <li>✅ <strong>Pédagogie Active</strong> : 80% de pratique pour une maîtrise réelle.</li>
-                                <li>✅ <strong>Certificats Valides</strong> : Reconnus par les employeurs en Haïti.</li>
-                                <li>✅ <strong>Horaires Flexibles</strong> : Cours le matin, midi, soir et week-end.</li>
+                                <li><strong>Expertise Reconnue</strong> : Plus de 10 ans d'expérience dans la formation.</li>
+                                <li><strong>Pédagogie Active</strong> : 80% de pratique pour une maîtrise réelle.</li>
+                                <li><strong>Certificats Valides</strong> : Reconnus par les employeurs en Haïti.</li>
+                                <li><strong>Horaires Flexibles</strong> : Cours le matin, midi, soir et week-end.</li>
                             </ul>
                         </div>
                         <div className="feature-box">
